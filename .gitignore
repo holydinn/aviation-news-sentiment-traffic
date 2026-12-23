@@ -1,0 +1,27 @@
+# Virtual environment & IDE
+.venv/
+.idea/
+__pycache__/
+*.pyc
+
+# Logs & parser artifacts
+*.log
+skipped_pages.txt
+
+# Raw and intermediate news data (large)
+news-csv/
+assets/lenta-lemmas/
+assets/lenta-text-sentiment/
+assets/lenta/lenta_*.csv
+assets/lenta/lenta_*.parquet
+assets/lenta/lenta-news-*.xlsx
+assets/ato/ato_news_lemma.csv
+assets/ato/ato_sentiment.csv
+assets/aviation21/aviation21_news_lemma.csv
+assets/aviation21/aviation21_sentiment.csv
+assets/*.xlsx
+
+# Intermediate lemmatization batches
+lemmas_batch_*.parquet
+lenta_lemmas_with_batch.parquet
+/*.xlsx

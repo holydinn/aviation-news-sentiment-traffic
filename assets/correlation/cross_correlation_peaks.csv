@@ -1,0 +1,37 @@
+target,sentiment,lag,correlation
+Passengers domestic,A21 text,2,0.2918523854221734
+Passengers domestic,A21 title,2,0.30617263159251595
+Passengers domestic,ATO text,2,0.42079381978226477
+Passengers domestic,ATO title,0,0.2241105298329289
+Passengers domestic,Lenta text diff,0,-0.15285611197280705
+Passengers domestic,Lenta title,5,0.3204425795234021
+Passengers domestic Diff,A21 text,1,0.2836536044947493
+Passengers domestic Diff,A21 title,3,0.3380089559144235
+Passengers domestic Diff,ATO text,1,0.37818730619420193
+Passengers domestic Diff,ATO title,0,0.18120061222059214
+Passengers domestic Diff,Lenta text diff,4,-0.19607240145046337
+Passengers domestic Diff,Lenta title,0,0.36349708254942664
+Passengers international,A21 text,4,0.2255805698302247
+Passengers international,A21 title,4,0.1904460016958729
+Passengers international,ATO text,4,0.445122280809477
+Passengers international,ATO title,1,0.16123641013239318
+Passengers international,Lenta text diff,6,-0.11165025993491386
+Passengers international,Lenta title,1,0.203953834563046
+Passengers international Diff,A21 text,2,0.05887963474027786
+Passengers international Diff,A21 title,4,0.17387982084717843
+Passengers international Diff,ATO text,6,0.45463928879777293
+Passengers international Diff,ATO title,1,0.26305504738214586
+Passengers international Diff,Lenta text diff,6,-0.1375161602547266
+Passengers international Diff,Lenta title,3,0.4035169487326463
+Passengers total,A21 text,3,0.26255742743152743
+Passengers total,A21 title,2,0.2875687102005589
+Passengers total,ATO text,2,0.41772636991950596
+Passengers total,ATO title,0,0.22086915498351903
+Passengers total,Lenta text diff,0,-0.10304781850674531
+Passengers total,Lenta title,1,0.2805107144984636
+Passengers total Diff,A21 text,1,0.16041361855125344
+Passengers total Diff,A21 title,3,0.25580579696708033
+Passengers total Diff,ATO text,2,0.3918817596738808
+Passengers total Diff,ATO title,0,0.2376666763274556
+Passengers total Diff,Lenta text diff,4,-0.1566050706630802
+Passengers total Diff,Lenta title,0,0.396334489504218

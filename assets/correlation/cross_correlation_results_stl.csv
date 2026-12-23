@@ -1,0 +1,211 @@
+target,sentiment,lag,correlation
+Passengers total resid,Lenta text diff,0,-0.039556158080168075
+Passengers total resid,Lenta text diff,1,-0.1432317158917127
+Passengers total resid,Lenta text diff,2,-0.12478962104087396
+Passengers total resid,Lenta text diff,3,-0.10798605362216011
+Passengers total resid,Lenta text diff,4,-0.10029009079722359
+Passengers total resid,Lenta text diff,5,-0.1971344043044338
+Passengers total resid,Lenta text diff,6,-0.11036614359606223
+Passengers total resid,Lenta text,0,-0.17067202947584856
+Passengers total resid,Lenta text,1,-0.14163011272501896
+Passengers total resid,Lenta text,2,-0.07840003494897431
+Passengers total resid,Lenta text,3,-0.02939456627202583
+Passengers total resid,Lenta text,4,0.00962792678586742
+Passengers total resid,Lenta text,5,0.047307388141869765
+Passengers total resid,Lenta text,6,0.16604753438305464
+Passengers total resid,Lenta title,0,0.37082745280155643
+Passengers total resid,Lenta title,1,0.4356868007338935
+Passengers total resid,Lenta title,2,0.3993841491469656
+Passengers total resid,Lenta title,3,0.42391264918673405
+Passengers total resid,Lenta title,4,0.3684892085459972
+Passengers total resid,Lenta title,5,0.352760479349603
+Passengers total resid,Lenta title,6,0.2789807613651981
+Passengers total resid,Lenta avg,0,0.11476711529838936
+Passengers total resid,Lenta avg,1,0.17489678037190096
+Passengers total resid,Lenta avg,2,0.19706576624584965
+Passengers total resid,Lenta avg,3,0.24794243540579156
+Passengers total resid,Lenta avg,4,0.23997549139001312
+Passengers total resid,Lenta avg,5,0.25641704108550456
+Passengers total resid,Lenta avg,6,0.29275022419107577
+Passengers total resid,ATO text,0,0.25644296136923295
+Passengers total resid,ATO text,1,0.37274610072410297
+Passengers total resid,ATO text,2,0.41022754323457983
+Passengers total resid,ATO text,3,0.42360088754695313
+Passengers total resid,ATO text,4,0.3941942491561787
+Passengers total resid,ATO text,5,0.29470568490099897
+Passengers total resid,ATO text,6,0.13080797060520868
+Passengers total resid,ATO title,0,0.2024868324529489
+Passengers total resid,ATO title,1,0.2215412568389903
+Passengers total resid,ATO title,2,0.15642001347318757
+Passengers total resid,ATO title,3,0.07655102541358316
+Passengers total resid,ATO title,4,0.033635606920103006
+Passengers total resid,ATO title,5,-0.0009677163779843858
+Passengers total resid,ATO title,6,0.03501082058492702
+Passengers total resid,ATO avg,0,0.2766026843365685
+Passengers total resid,ATO avg,1,0.3563128581187146
+Passengers total resid,ATO avg,2,0.3408352019078597
+Passengers total resid,ATO avg,3,0.29257862464993006
+Passengers total resid,ATO avg,4,0.23450693641199452
+Passengers total resid,ATO avg,5,0.15623681019563335
+Passengers total resid,ATO avg,6,0.09444519143026518
+Passengers total resid,A21 text,0,-0.04049836404637583
+Passengers total resid,A21 text,1,0.0677811784430622
+Passengers total resid,A21 text,2,0.12998791659004857
+Passengers total resid,A21 text,3,0.20347989952055556
+Passengers total resid,A21 text,4,0.17049048138103715
+Passengers total resid,A21 text,5,0.14893490411149493
+Passengers total resid,A21 text,6,0.09357542707437116
+Passengers total resid,A21 title,0,0.0344509405762904
+Passengers total resid,A21 title,1,0.160710208444581
+Passengers total resid,A21 title,2,0.2176389487913714
+Passengers total resid,A21 title,3,0.19989668777767503
+Passengers total resid,A21 title,4,0.13119622727689778
+Passengers total resid,A21 title,5,0.0429338683335452
+Passengers total resid,A21 title,6,0.04598486800018991
+Passengers total resid,A21 avg,0,0.0016412013386925036
+Passengers total resid,A21 avg,1,0.14493540210326383
+Passengers total resid,A21 avg,2,0.2170700381930183
+Passengers total resid,A21 avg,3,0.2427617180734484
+Passengers total resid,A21 avg,4,0.1797127088721973
+Passengers total resid,A21 avg,5,0.10821345700720872
+Passengers total resid,A21 avg,6,0.0809645082081958
+Passengers domestic resid,Lenta text diff,0,-0.12426941638846148
+Passengers domestic resid,Lenta text diff,1,-0.16090658853537962
+Passengers domestic resid,Lenta text diff,2,-0.1057659565393653
+Passengers domestic resid,Lenta text diff,3,-0.10888389502866051
+Passengers domestic resid,Lenta text diff,4,-0.14041796549140215
+Passengers domestic resid,Lenta text diff,5,-0.1479876037339175
+Passengers domestic resid,Lenta text diff,6,-0.07056917541559167
+Passengers domestic resid,Lenta text,0,-0.15946763269115666
+Passengers domestic resid,Lenta text,1,-0.07306283560271977
+Passengers domestic resid,Lenta text,2,0.01213144313797215
+Passengers domestic resid,Lenta text,3,0.06074211029727839
+Passengers domestic resid,Lenta text,4,0.11612146144713674
+Passengers domestic resid,Lenta text,5,0.19979114396737596
+Passengers domestic resid,Lenta text,6,0.2928689140495445
+Passengers domestic resid,Lenta title,0,0.3615167509233547
+Passengers domestic resid,Lenta title,1,0.44420312752322927
+Passengers domestic resid,Lenta title,2,0.4431175146985634
+Passengers domestic resid,Lenta title,3,0.47677489302260545
+Passengers domestic resid,Lenta title,4,0.46445102747658007
+Passengers domestic resid,Lenta title,5,0.47825936069451086
+Passengers domestic resid,Lenta title,6,0.42403307250219174
+Passengers domestic resid,Lenta avg,0,0.11684851417840637
+Passengers domestic resid,Lenta avg,1,0.22966580194584124
+Passengers domestic resid,Lenta avg,2,0.28985974881629845
+Passengers domestic resid,Lenta avg,3,0.34533794986833843
+Passengers domestic resid,Lenta avg,4,0.37619467361410175
+Passengers domestic resid,Lenta avg,5,0.44363070087303486
+Passengers domestic resid,Lenta avg,6,0.4734273393104358
+Passengers domestic resid,ATO text,0,0.3040145043881009
+Passengers domestic resid,ATO text,1,0.4042883069727465
+Passengers domestic resid,ATO text,2,0.42023912906532823
+Passengers domestic resid,ATO text,3,0.3440844055872063
+Passengers domestic resid,ATO text,4,0.21961739403878447
+Passengers domestic resid,ATO text,5,0.06159956212669448
+Passengers domestic resid,ATO text,6,-0.10943234395778456
+Passengers domestic resid,ATO title,0,0.1905768909243884
+Passengers domestic resid,ATO title,1,0.2022752596535759
+Passengers domestic resid,ATO title,2,0.13725287345493364
+Passengers domestic resid,ATO title,3,0.038963197247698395
+Passengers domestic resid,ATO title,4,0.003822941015972373
+Passengers domestic resid,ATO title,5,0.03464358011059843
+Passengers domestic resid,ATO title,6,0.11861077392358288
+Passengers domestic resid,ATO avg,0,0.2961136795524331
+Passengers domestic resid,ATO avg,1,0.36063600481372804
+Passengers domestic resid,ATO avg,2,0.3334911974871909
+Passengers domestic resid,ATO avg,3,0.22170152524166084
+Passengers domestic resid,ATO avg,4,0.11993879219641895
+Passengers domestic resid,ATO avg,5,0.0577343850101584
+Passengers domestic resid,ATO avg,6,0.027803714536937724
+Passengers domestic resid,A21 text,0,-0.01707249139308276
+Passengers domestic resid,A21 text,1,0.10523846145537583
+Passengers domestic resid,A21 text,2,0.15544494056622443
+Passengers domestic resid,A21 text,3,0.15498365510631118
+Passengers domestic resid,A21 text,4,0.03696262691360943
+Passengers domestic resid,A21 text,5,-0.05819703571798385
+Passengers domestic resid,A21 text,6,-0.1244126055075128
+Passengers domestic resid,A21 title,0,0.016489591646513858
+Passengers domestic resid,A21 title,1,0.1918441271854586
+Passengers domestic resid,A21 title,2,0.2878826532877192
+Passengers domestic resid,A21 title,3,0.291285603336238
+Passengers domestic resid,A21 title,4,0.13819997054148672
+Passengers domestic resid,A21 title,5,0.022329524155517127
+Passengers domestic resid,A21 title,6,-0.017103697916750024
+Passengers domestic resid,A21 avg,0,0.0019997559212274444
+Passengers domestic resid,A21 avg,1,0.18610234151899363
+Passengers domestic resid,A21 avg,2,0.27839938310597007
+Passengers domestic resid,A21 avg,3,0.2797638707143444
+Passengers domestic resid,A21 avg,4,0.11449910502314307
+Passengers domestic resid,A21 avg,5,-0.015311706937330947
+Passengers domestic resid,A21 avg,6,-0.07727502850475015
+Passengers international resid,Lenta text diff,0,0.0440732875075523
+Passengers international resid,Lenta text diff,1,-0.06458916506892483
+Passengers international resid,Lenta text diff,2,-0.09146870250792571
+Passengers international resid,Lenta text diff,3,-0.050135801161370536
+Passengers international resid,Lenta text diff,4,0.01347512476974942
+Passengers international resid,Lenta text diff,5,-0.03433989023969439
+Passengers international resid,Lenta text diff,6,-0.09048036583598489
+Passengers international resid,Lenta text,0,-0.16677968741149493
+Passengers international resid,Lenta text,1,-0.20298490415916842
+Passengers international resid,Lenta text,2,-0.20568279144894983
+Passengers international resid,Lenta text,3,-0.19569192901677035
+Passengers international resid,Lenta text,4,-0.22119378713624002
+Passengers international resid,Lenta text,5,-0.30840950363810377
+Passengers international resid,Lenta text,6,-0.32950030202592856
+Passengers international resid,Lenta title,0,0.31348093731860277
+Passengers international resid,Lenta title,1,0.2836208194170676
+Passengers international resid,Lenta title,2,0.1741040824856945
+Passengers international resid,Lenta title,3,0.088660758403199
+Passengers international resid,Lenta title,4,-0.09199700553975404
+Passengers international resid,Lenta title,5,-0.2522125818483178
+Passengers international resid,Lenta title,6,-0.2661039890509396
+Passengers international resid,Lenta avg,0,0.08087942075844692
+Passengers international resid,Lenta avg,1,0.0341040359464385
+Passengers international resid,Lenta avg,2,-0.037319257660497235
+Passengers international resid,Lenta avg,3,-0.0824716099054911
+Passengers international resid,Lenta avg,4,-0.21503153029298328
+Passengers international resid,Lenta avg,5,-0.3776306714350312
+Passengers international resid,Lenta avg,6,-0.39954605643856655
+Passengers international resid,ATO text,0,0.20736632084788284
+Passengers international resid,ATO text,1,0.27461850210988326
+Passengers international resid,ATO text,2,0.291478369493851
+Passengers international resid,ATO text,3,0.30899880040354694
+Passengers international resid,ATO text,4,0.3362933921594043
+Passengers international resid,ATO text,5,0.23041569225630762
+Passengers international resid,ATO text,6,0.20383099989033246
+Passengers international resid,ATO title,0,0.13124503612713925
+Passengers international resid,ATO title,1,0.1294607219065992
+Passengers international resid,ATO title,2,0.06002677424471217
+Passengers international resid,ATO title,3,0.005655256421396751
+Passengers international resid,ATO title,4,-0.08118412722947368
+Passengers international resid,ATO title,5,-0.17021741540318797
+Passengers international resid,ATO title,6,-0.21635758610700695
+Passengers international resid,ATO avg,0,0.20278313283538635
+Passengers international resid,ATO avg,1,0.23957377228226368
+Passengers international resid,ATO avg,2,0.20734310944323556
+Passengers international resid,ATO avg,3,0.17893593633020338
+Passengers international resid,ATO avg,4,0.12115353074562224
+Passengers international resid,ATO avg,5,0.00019715736769369745
+Passengers international resid,ATO avg,6,-0.04848774769208106
+Passengers international resid,A21 text,0,0.004814259138636899
+Passengers international resid,A21 text,1,0.08032218992010168
+Passengers international resid,A21 text,2,0.1614553352018509
+Passengers international resid,A21 text,3,0.23319468397836957
+Passengers international resid,A21 text,4,0.24708008455923552
+Passengers international resid,A21 text,5,0.22966605051338068
+Passengers international resid,A21 text,6,0.14058161580334325
+Passengers international resid,A21 title,0,0.0037316746109866787
+Passengers international resid,A21 title,1,0.03694441564081687
+Passengers international resid,A21 title,2,0.04214044683354216
+Passengers international resid,A21 title,3,0.043585845000095456
+Passengers international resid,A21 title,4,0.060997827019786025
+Passengers international resid,A21 title,5,0.04746333500694735
+Passengers international resid,A21 title,6,0.03465021415858233
+Passengers international resid,A21 avg,0,0.005010682960001731
+Passengers international resid,A21 avg,1,0.06815248921709365
+Passengers international resid,A21 avg,2,0.11415734445751684
+Passengers international resid,A21 avg,3,0.1516451600649087
+Passengers international resid,A21 avg,4,0.17157075236227728
+Passengers international resid,A21 avg,5,0.15394332049738085
+Passengers international resid,A21 avg,6,0.09788655438052132

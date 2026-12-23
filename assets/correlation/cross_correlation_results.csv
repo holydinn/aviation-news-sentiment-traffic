@@ -1,0 +1,253 @@
+target,sentiment,lag,correlation
+Passengers total,Lenta text diff,0,-0.10304781850674531
+Passengers total,Lenta text diff,1,-0.07598398692229832
+Passengers total,Lenta text diff,2,-0.05049418001071511
+Passengers total,Lenta text diff,3,-0.021576953285583206
+Passengers total,Lenta text diff,4,-0.0015434664932586853
+Passengers total,Lenta text diff,5,-0.0664020231850549
+Passengers total,Lenta text diff,6,-0.04847005909168827
+Passengers total,Lenta title,0,0.26409642395329114
+Passengers total,Lenta title,1,0.2805107144984636
+Passengers total,Lenta title,2,0.23658140131954428
+Passengers total,Lenta title,3,0.23975218384331226
+Passengers total,Lenta title,4,0.26276541074233684
+Passengers total,Lenta title,5,0.2762126462557265
+Passengers total,Lenta title,6,0.274533505860001
+Passengers total,ATO text,0,0.2508809755776643
+Passengers total,ATO text,1,0.3677088105981909
+Passengers total,ATO text,2,0.41772636991950596
+Passengers total,ATO text,3,0.3568094898734699
+Passengers total,ATO text,4,0.29560991470413456
+Passengers total,ATO text,5,0.17908215078854406
+Passengers total,ATO text,6,0.04481956681055787
+Passengers total,ATO title,0,0.22086915498351903
+Passengers total,ATO title,1,0.17756477258973444
+Passengers total,ATO title,2,0.1160227280525731
+Passengers total,ATO title,3,0.04340002005418529
+Passengers total,ATO title,4,0.040576692855904664
+Passengers total,ATO title,5,0.04235999862254487
+Passengers total,ATO title,6,0.08265147153833764
+Passengers total,A21 text,0,0.006762210608701782
+Passengers total,A21 text,1,0.16110631494715907
+Passengers total,A21 text,2,0.2574097089569599
+Passengers total,A21 text,3,0.26255742743152743
+Passengers total,A21 text,4,0.1516806944970687
+Passengers total,A21 text,5,-0.02787580574337242
+Passengers total,A21 text,6,-0.19555627106892962
+Passengers total,A21 title,0,0.04573558306102226
+Passengers total,A21 title,1,0.1751518219269143
+Passengers total,A21 title,2,0.2875687102005589
+Passengers total,A21 title,3,0.2870545379598043
+Passengers total,A21 title,4,0.19914870565801954
+Passengers total,A21 title,5,0.039542872585351274
+Passengers total,A21 title,6,-0.017368268609071615
+Passengers domestic,Lenta text diff,0,-0.15285611197280705
+Passengers domestic,Lenta text diff,1,-0.09893217623960768
+Passengers domestic,Lenta text diff,2,-0.027739468754428617
+Passengers domestic,Lenta text diff,3,-0.0018659322946945544
+Passengers domestic,Lenta text diff,4,-0.008820286005263299
+Passengers domestic,Lenta text diff,5,-0.04316162391047701
+Passengers domestic,Lenta text diff,6,-0.011227215140964447
+Passengers domestic,Lenta title,0,0.2631841270716677
+Passengers domestic,Lenta title,1,0.2821605502428311
+Passengers domestic,Lenta title,2,0.24432949086757305
+Passengers domestic,Lenta title,3,0.2583742147173602
+Passengers domestic,Lenta title,4,0.2944314107302607
+Passengers domestic,Lenta title,5,0.3204425795234021
+Passengers domestic,Lenta title,6,0.2988495459635925
+Passengers domestic,ATO text,0,0.304147985420997
+Passengers domestic,ATO text,1,0.4002128668188922
+Passengers domestic,ATO text,2,0.42079381978226477
+Passengers domestic,ATO text,3,0.3043911161520598
+Passengers domestic,ATO text,4,0.1727462573198474
+Passengers domestic,ATO text,5,0.03883343593082384
+Passengers domestic,ATO text,6,-0.10088642382423156
+Passengers domestic,ATO title,0,0.2241105298329289
+Passengers domestic,ATO title,1,0.16313785357527164
+Passengers domestic,ATO title,2,0.09350624441383716
+Passengers domestic,ATO title,3,0.027535832087593963
+Passengers domestic,ATO title,4,0.02375772069154136
+Passengers domestic,ATO title,5,0.049981911161206136
+Passengers domestic,ATO title,6,0.09683941115651784
+Passengers domestic,A21 text,0,0.033134640989955784
+Passengers domestic,A21 text,1,0.203682032043741
+Passengers domestic,A21 text,2,0.2918523854221734
+Passengers domestic,A21 text,3,0.25425790467685366
+Passengers domestic,A21 text,4,0.09004129329263409
+Passengers domestic,A21 text,5,-0.11020899067213173
+Passengers domestic,A21 text,6,-0.2800687733986493
+Passengers domestic,A21 title,0,0.042347085426515274
+Passengers domestic,A21 title,1,0.1865037429202796
+Passengers domestic,A21 title,2,0.30617263159251595
+Passengers domestic,A21 title,3,0.3041404256764889
+Passengers domestic,A21 title,4,0.1708967849603433
+Passengers domestic,A21 title,5,-0.007071287585657066
+Passengers domestic,A21 title,6,-0.07926270100460073
+Passengers international,Lenta text diff,0,0.02802107835259779
+Passengers international,Lenta text diff,1,-0.008513164860106498
+Passengers international,Lenta text diff,2,-0.08270111836659931
+Passengers international,Lenta text diff,3,-0.0544461930405248
+Passengers international,Lenta text diff,4,0.013568853111954212
+Passengers international,Lenta text diff,5,-0.09210876720809985
+Passengers international,Lenta text diff,6,-0.11165025993491386
+Passengers international,Lenta title,0,0.19390118518336694
+Passengers international,Lenta title,1,0.203953834563046
+Passengers international,Lenta title,2,0.15431987343418316
+Passengers international,Lenta title,3,0.12943982238883367
+Passengers international,Lenta title,4,0.11290676508484067
+Passengers international,Lenta title,5,0.09088249357561659
+Passengers international,Lenta title,6,0.13058111808263112
+Passengers international,ATO text,0,0.07231498284332105
+Passengers international,ATO text,1,0.20433737442369349
+Passengers international,ATO text,2,0.2941173730420645
+Passengers international,ATO text,3,0.35298947691864413
+Passengers international,ATO text,4,0.445122280809477
+Passengers international,ATO text,5,0.4093097616431933
+Passengers international,ATO text,6,0.34057467538696845
+Passengers international,ATO title,0,0.15388728661028753
+Passengers international,ATO title,1,0.16123641013239318
+Passengers international,ATO title,2,0.12933453292248667
+Passengers international,ATO title,3,0.061922340320252435
+Passengers international,ATO title,4,0.06100743213925867
+Passengers international,ATO title,5,0.012197889235998956
+Passengers international,ATO title,6,0.024665056506210228
+Passengers international,A21 text,0,-0.04958991486883515
+Passengers international,A21 text,1,0.03067900524981827
+Passengers international,A21 text,2,0.11487139764214666
+Passengers international,A21 text,3,0.19916892731316435
+Passengers international,A21 text,4,0.2255805698302247
+Passengers international,A21 text,5,0.1523455461357392
+Passengers international,A21 text,6,0.05030307202631707
+Passengers international,A21 title,0,0.04025614917795426
+Passengers international,A21 title,1,0.10591201851200291
+Passengers international,A21 title,2,0.16884989656850405
+Passengers international,A21 title,3,0.1654039483773236
+Passengers international,A21 title,4,0.1904460016958729
+Passengers international,A21 title,5,0.12283227783000622
+Passengers international,A21 title,6,0.1204775463643385
+Passengers total Diff,Lenta text diff,0,-0.04682727699431011
+Passengers total Diff,Lenta text diff,1,-0.059401915679361525
+Passengers total Diff,Lenta text diff,2,-0.10215673132136814
+Passengers total Diff,Lenta text diff,3,-0.1365826027326115
+Passengers total Diff,Lenta text diff,4,-0.1566050706630802
+Passengers total Diff,Lenta text diff,5,-0.1562708923196728
+Passengers total Diff,Lenta text diff,6,-0.13257346830935285
+Passengers total Diff,Lenta title,0,0.396334489504218
+Passengers total Diff,Lenta title,1,0.39487040140252466
+Passengers total Diff,Lenta title,2,0.3791853767407369
+Passengers total Diff,Lenta title,3,0.3904053471199968
+Passengers total Diff,Lenta title,4,0.3410709351537223
+Passengers total Diff,Lenta title,5,0.2944344923714438
+Passengers total Diff,Lenta title,6,0.28300621357321987
+Passengers total Diff,ATO text,0,0.31420731381743616
+Passengers total Diff,ATO text,1,0.38523387310875423
+Passengers total Diff,ATO text,2,0.3918817596738808
+Passengers total Diff,ATO text,3,0.3737671659508333
+Passengers total Diff,ATO text,4,0.37455795266373487
+Passengers total Diff,ATO text,5,0.344575846710921
+Passengers total Diff,ATO text,6,0.37918781581693756
+Passengers total Diff,ATO title,0,0.2376666763274556
+Passengers total Diff,ATO title,1,0.2332379379833266
+Passengers total Diff,ATO title,2,0.21758187297672638
+Passengers total Diff,ATO title,3,0.138860800887511
+Passengers total Diff,ATO title,4,0.03980899175379059
+Passengers total Diff,ATO title,5,-0.022534596473404386
+Passengers total Diff,ATO title,6,0.06317837107110143
+Passengers total Diff,A21 text,0,0.07380406217224685
+Passengers total Diff,A21 text,1,0.16041361855125344
+Passengers total Diff,A21 text,2,0.1269873882917179
+Passengers total Diff,A21 text,3,0.07472710344182797
+Passengers total Diff,A21 text,4,0.017041297953797326
+Passengers total Diff,A21 text,5,-0.038890514499344574
+Passengers total Diff,A21 text,6,-0.013003137453153794
+Passengers total Diff,A21 title,0,0.13844311157719355
+Passengers total Diff,A21 title,1,0.23216413006358272
+Passengers total Diff,A21 title,2,0.21594373332379965
+Passengers total Diff,A21 title,3,0.25580579696708033
+Passengers total Diff,A21 title,4,0.2033181339984207
+Passengers total Diff,A21 title,5,0.12446119691374614
+Passengers total Diff,A21 title,6,0.047686819831502414
+Passengers domestic Diff,Lenta text diff,0,-0.06361787677830859
+Passengers domestic Diff,Lenta text diff,1,-0.08137600675023207
+Passengers domestic Diff,Lenta text diff,2,-0.08862337360043594
+Passengers domestic Diff,Lenta text diff,3,-0.12927021383466458
+Passengers domestic Diff,Lenta text diff,4,-0.19607240145046337
+Passengers domestic Diff,Lenta text diff,5,-0.1702387398463501
+Passengers domestic Diff,Lenta text diff,6,-0.0994282634007816
+Passengers domestic Diff,Lenta title,0,0.36349708254942664
+Passengers domestic Diff,Lenta title,1,0.3576494013056386
+Passengers domestic Diff,Lenta title,2,0.30875661269082727
+Passengers domestic Diff,Lenta title,3,0.30827962584118335
+Passengers domestic Diff,Lenta title,4,0.24957069856627306
+Passengers domestic Diff,Lenta title,5,0.21686451520549319
+Passengers domestic Diff,Lenta title,6,0.2032764231277728
+Passengers domestic Diff,ATO text,0,0.3255012351317991
+Passengers domestic Diff,ATO text,1,0.37818730619420193
+Passengers domestic Diff,ATO text,2,0.364766319822741
+Passengers domestic Diff,ATO text,3,0.29095055556608945
+Passengers domestic Diff,ATO text,4,0.20165644457110396
+Passengers domestic Diff,ATO text,5,0.14734216127840227
+Passengers domestic Diff,ATO text,6,0.20204873758588557
+Passengers domestic Diff,ATO title,0,0.18120061222059214
+Passengers domestic Diff,ATO title,1,0.16121784195200822
+Passengers domestic Diff,ATO title,2,0.12783707047750234
+Passengers domestic Diff,ATO title,3,0.06151390219621386
+Passengers domestic Diff,ATO title,4,-0.06633748495688582
+Passengers domestic Diff,ATO title,5,-0.11877175971708247
+Passengers domestic Diff,ATO title,6,0.04195974605725369
+Passengers domestic Diff,A21 text,0,0.18496711713189293
+Passengers domestic Diff,A21 text,1,0.2836536044947493
+Passengers domestic Diff,A21 text,2,0.206974200087954
+Passengers domestic Diff,A21 text,3,0.088564905503272
+Passengers domestic Diff,A21 text,4,-0.04784964460185749
+Passengers domestic Diff,A21 text,5,-0.11350732692964294
+Passengers domestic Diff,A21 text,6,-0.029073512539110887
+Passengers domestic Diff,A21 title,0,0.15268639685111077
+Passengers domestic Diff,A21 title,1,0.3260611099868919
+Passengers domestic Diff,A21 title,2,0.3058619111813983
+Passengers domestic Diff,A21 title,3,0.3380089559144235
+Passengers domestic Diff,A21 title,4,0.21052399769918032
+Passengers domestic Diff,A21 title,5,0.08727913127125743
+Passengers domestic Diff,A21 title,6,-0.0007127142001657565
+Passengers international Diff,Lenta text diff,0,-0.030639751898921777
+Passengers international Diff,Lenta text diff,1,-0.03829385328077983
+Passengers international Diff,Lenta text diff,2,-0.1013709802058071
+Passengers international Diff,Lenta text diff,3,-0.1267951329722152
+Passengers international Diff,Lenta text diff,4,-0.11145494351098033
+Passengers international Diff,Lenta text diff,5,-0.12494654586647089
+Passengers international Diff,Lenta text diff,6,-0.1375161602547266
+Passengers international Diff,Lenta title,0,0.3838311471049618
+Passengers international Diff,Lenta title,1,0.3850450282249907
+Passengers international Diff,Lenta title,2,0.3902731539292059
+Passengers international Diff,Lenta title,3,0.4035169487326463
+Passengers international Diff,Lenta title,4,0.360330970148204
+Passengers international Diff,Lenta title,5,0.3071613976002553
+Passengers international Diff,Lenta title,6,0.3002404006623291
+Passengers international Diff,ATO text,0,0.27773089340197543
+Passengers international Diff,ATO text,1,0.35481323341243337
+Passengers international Diff,ATO text,2,0.37167065313601333
+Passengers international Diff,ATO text,3,0.3891325231209214
+Passengers international Diff,ATO text,4,0.44369701912194165
+Passengers international Diff,ATO text,5,0.43298862118860737
+Passengers international Diff,ATO text,6,0.45463928879777293
+Passengers international Diff,ATO title,0,0.2563399436922232
+Passengers international Diff,ATO title,1,0.26305504738214586
+Passengers international Diff,ATO title,2,0.2581524932083856
+Passengers international Diff,ATO title,3,0.1758288742604134
+Passengers international Diff,ATO title,4,0.10531873131311138
+Passengers international Diff,ATO title,5,0.04705419187764515
+Passengers international Diff,ATO title,6,0.06957232685491758
+Passengers international Diff,A21 text,0,-0.01198610093064797
+Passengers international Diff,A21 text,1,0.057920602037166626
+Passengers international Diff,A21 text,2,0.05887963474027786
+Passengers international Diff,A21 text,3,0.05740059883185038
+Passengers international Diff,A21 text,4,0.05797457188046826
+Passengers international Diff,A21 text,5,0.018035843921488964
+Passengers international Diff,A21 text,6,0.0009002211568120091
+Passengers international Diff,A21 title,0,0.1157762258052692
+Passengers international Diff,A21 title,1,0.14396067894271017
+Passengers international Diff,A21 title,2,0.1320931786937564
+Passengers international Diff,A21 title,3,0.17311663765351448
+Passengers international Diff,A21 title,4,0.17387982084717843
+Passengers international Diff,A21 title,5,0.13287437411498806
+Passengers international Diff,A21 title,6,0.07662840612210957
