@@ -58,7 +58,7 @@
 | `assets/lenta/`, `assets/ato/`, `assets/aviation21/` | Очищенные новости, леммы, тональности и помесячные агрегаты. |
 | `assets/lenta-lemmas/`, `assets/lenta-text-sentiment/` | Промежуточные Parquet/CSV с леммами и результатами RuBERT (очень большие файлы). |
 | `assets/granger/`, `assets/var/`, `assets/correlation/` | Результаты тестов Грейнджера, VAR и корреляционного анализа. |
-| `assets/images/` | Сохранённые графики (STL, ACF/PACF, ARIMA, кросс-корреляции и др.). |
+| `assets/images/` | Сохранённые графики (STL, ACF/PACF, ARIMA, кросс-корреляции и др.); основные графики из корня проекта перенесены в `assets/images/plots/`. |
 | `merged_traffic_and_sentiment*.csv`, `granger_results_*.csv`, `var_results_*.csv`, `yearly_means.csv`, `monthly_yearly_avg.csv` | Сводные таблицы и результаты расчётов. |
 
 ## Требования

@@ -521,7 +521,7 @@ def cross_corr_stl():
             plt.ylabel('Коэф. корреляции')
             plt.legend()
             plt.grid()
-        plt.savefig(f"cross-corr-{target}.png")
+        plt.savefig(f"assets/images/plots/cross-corr-{target}.png")
         plt.tight_layout()
         plt.show()
 
